@@ -6,7 +6,7 @@
 
 **Dashboard cards only.** To use them you need a classic Truma iNet Box and the **[Truma iNet Bridge](https://github.com/Lorilonlon/truma-home-assistant-bridge)**, paired and connected to Home Assistant via MQTT. Install the bridge first. For schedules, also install its [timer helpers, script and automation](https://github.com/Lorilonlon/truma-home-assistant-bridge/blob/main/dashboard/TIMER.md).
 
-Home Assistant dashboard cards for space heating, hot water, schedules and fault messages from the classic **Truma iNet Box**. The controls and status labels are in German.
+Home Assistant dashboard cards for space heating, hot water, schedules and fault messages from the classic **Truma iNet Box**. The cards follow your Home Assistant profile language: German, English, French, Spanish, Italian or Portuguese, with English as the fallback. This includes the timer form, calendar and status messages. Timer times use the Home Assistant time zone.
 
 ## Dashboard preview
 
@@ -28,7 +28,7 @@ Install and pair the [Truma iNet Bridge](https://github.com/Lorilonlon/truma-hom
 
 ## Installation
 
-1. Open HACS. Under **Custom repositories**, add this GitHub repository as **Dashboard** if it is not listed yet. [Open in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lorilonlon&repository=truma-inet-dashboard&category=plugin)
+1. Open **HACS** and search for **Truma iNet Dashboard**. [Open in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lorilonlon&repository=truma-inet-dashboard&category=plugin)
 2. Download **Truma iNet Dashboard** and reload the browser. In a storage-mode dashboard HACS registers the module. For YAML-managed resources, register `/hacsfiles/truma-inet-dashboard/truma-inet-dashboard.js` as a JavaScript module.
 3. Add a manual card and paste the example below. Adjust entity IDs for your installation. If you already use the bridge's manually installed cards, keep your card configurations. Once the HACS resource is registered, remove the old dashboard resource entries for `camper-inet-card.js` and `camper-inet-fault-card.js` and reload.
 

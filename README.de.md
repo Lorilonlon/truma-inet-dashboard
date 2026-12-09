@@ -8,6 +8,8 @@
 
 Mit diesen Karten steuerst du Heizung und Warmwasser, planst Timer und siehst Gerätemeldungen deiner klassischen Truma iNet-Box in Home Assistant.
 
+Die Karten übernehmen die Sprache deines Home-Assistant-Profils. Verfügbar sind Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch. Für weitere Sprachen erscheint die Oberfläche auf Englisch. Das gilt auch für Timerformular, Kalender und Statusmeldungen. Timer verwenden die in Home Assistant eingestellte Zeitzone.
+
 ## Dashboard-Vorschau
 
 Die Mobilansicht kombiniert das Thermostat-Drehrad von Home Assistant mit den Truma-Karten. Der grüne Timer zeigt von der Box bestätigte Einstellungen. Alle Messwerte sind Beispieldaten, Zeitangaben sind ausgeblendet.
@@ -25,7 +27,7 @@ Die Mobilansicht kombiniert das Thermostat-Drehrad von Home Assistant mit den Tr
 ## Einrichtung
 
 1. Installiere und kopple zuerst die [Truma iNet Bridge](https://github.com/Lorilonlon/truma-home-assistant-bridge/blob/main/README.de.md). Sie stellt die benötigten MQTT-Entitäten bereit. Für die Timerkarte brauchst du zusätzlich die [Timer-Helfer, das Skript und die Automation](https://github.com/Lorilonlon/truma-home-assistant-bridge/blob/main/dashboard/TIMER.md).
-2. Öffne [Truma iNet Dashboard in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lorilonlon&repository=truma-inet-dashboard&category=plugin). Falls es in der Suche noch fehlt, füge dieses GitHub-Repository unter „Benutzerdefinierte Repositories“ mit dem Typ „Dashboard“ hinzu. Lade das Paket herunter und lade die Browserseite neu.
+2. Öffne **HACS**, suche nach **Truma iNet Dashboard** und wähle **Herunterladen**. Lade anschließend die Browserseite neu. [Direkt in HACS öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lorilonlon&repository=truma-inet-dashboard&category=plugin)
 3. Bei über die Oberfläche verwalteten Dashboards trägt HACS das Modul ein. Verwaltet dein Dashboard Ressourcen über YAML, trage `/hacsfiles/truma-inet-dashboard/truma-inet-dashboard.js` als JavaScript-Modul ein. Hast du die Karten zuvor manuell installiert, behalte deine Kartenkonfigurationen. Sobald die HACS-Ressource eingetragen ist, entferne die alten Ressourceneinträge für `camper-inet-card.js` und `camper-inet-fault-card.js` und lade die Browserseite neu.
 4. Lege eine manuelle Karte an und füge das Beispiel ein. Passe die Entitäts-IDs an deine Installation an.
 
