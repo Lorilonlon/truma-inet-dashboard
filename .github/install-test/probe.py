@@ -8,7 +8,7 @@ from homeassistant.const import EVENT_HOMEASSISTANT_STARTED
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
 REPOSITORY = "Lorilonlon/truma-inet-dashboard"
-RELEASE = "v1.0.1"
+RELEASE = "v1.1.0"
 FILENAME = "truma-inet-dashboard.js"
 
 
@@ -21,10 +21,10 @@ async def async_setup(hass, config):
             repo = hacs.repositories.get_by_full_name(REPOSITORY)
             assert repo and not repo.data.installed
             if Path("/config/test-mode").read_text().strip() == "upgrade":
-                await repo.async_download_repository(ref="v1.0.0")
-                assert repo.display_installed_version == "v1.0.0"
+                await repo.async_download_repository(ref="v1.0.1")
+                assert repo.display_installed_version == "v1.0.1"
                 previous = Path(repo.localpath, FILENAME).read_bytes()
-                assert hashlib.sha256(previous).hexdigest() == "3e840d42dba03f3da95835dcafb07691a356e4c5b6f982962d83f23af9cb79ea"
+                assert hashlib.sha256(previous).hexdigest() == "8bb9cdb94396a303c42975e7fbd29e5f2df99c7500a4a2485067fbfe4c54a245"
             await repo.async_download_repository(ref=RELEASE)
             assert repo.data.installed and repo.display_installed_version == RELEASE
             await hacs.data.async_write()
